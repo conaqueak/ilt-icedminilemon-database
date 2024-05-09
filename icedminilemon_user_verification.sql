@@ -1,0 +1,13 @@
+DROP TABLE IF EXISTS `verification`;
+
+CREATE TABLE `verification` (
+  `id` char(35) NOT NULL,
+  `user_id` char(35) DEFAULT NULL,
+  `usage` varchar(50) DEFAULT NULL,
+  `code` char(6) DEFAULT NULL,
+  `chance` tinyint(1) DEFAULT NULL,
+  `create_timestamp` timestamp(3) NULL DEFAULT NULL,
+  `sendable_timestamp` timestamp(3) NULL DEFAULT NULL,
+  `expire_timestamp` timestamp(3) NULL DEFAULT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
